@@ -5,5 +5,7 @@
 * Ionic
     * [Ionic vorbereiten](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Ionic-vorbereiten)
     * [Testen (Simulator/Device)](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Ionic-testen-(Simulator-&-Device))
-* [Webstorm benutzen](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Arbeiten-mit-Webstorm-&-Ionic-=--3)
-* **[Development Guidelines](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Development-Guidelines)**
+* Entwicklung
+    * [Webstorm benutzen](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Arbeiten-mit-Webstorm-&-Ionic-=--3)
+    * [Ionic Component Doc](http://ionicframework.com/docs/components/#overview)
+    * **[Development Guidelines](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Development-Guidelines)**
