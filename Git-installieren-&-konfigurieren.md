@@ -1,3 +1,4 @@
+# Windows
 1. https://git-scm.com/ - Git-Anwendung herunterladen / installieren.
 2. Git-Gui starten
 3. SSH-Key generieren
@@ -21,3 +22,8 @@ und
 `$ git config --global user.email johndoe@example.com`
 
 7. Enjoy - Ihr solltet nun in der Lage sein, mit Github zu kommunizieren.
+
+# MacOS / Linux
+Alles wie bei Windows, ausser:
+
+3. In der Konsole den Befehl `ssh-keygen -t rsa` eingeben und mit Enter bestaegtigen. Passwort braucht ihr nicht eingeben, einfach mit Enter bestaegtigen. Anschliessend befindet sich im Verzeichnis `~/.ssh/` die Datei `id_rsa.pub`. Den Inhalt der Datei müsst ihr auf der Github-Seite als Schlüssel eintragen.
