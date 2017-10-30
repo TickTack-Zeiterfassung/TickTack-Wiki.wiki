@@ -1,5 +1,3 @@
-Moinsen,
+![](https://image.prntscr.com/image/cOP7fZ4uSHeA9-2mD3xMbQ.png)
 
-hier findet ihr Informationen bezüglich der Entwicklung mit Ionic und co.
-
-HF
+Hier findet ihr Informationen bezüglich der Programmierung der TickTack-Zeiterfassung.
