@@ -1,4 +1,3 @@
-# Git installieren & konfigurieren
 1. https://git-scm.com/ - Git-Anwendung herunterladen / installieren.
 2. Git-Gui starten
 3. SSH-Key generieren
