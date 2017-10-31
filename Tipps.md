@@ -14,7 +14,7 @@ Bereichskommentare können durch `/**` + `Enter` erzeugt werden (Cursor muss daf
 
 ## Ionic CLI
 Das Ionic Command Line Interface kann uns durch den Befehl `ionic generate [<type>] [<name>]` folgendes generieren:
-* Page `ionic g page MyGeneratedPage`
-* Component `ionic g component MyGeneratedComponent`
+* Page _(`ionic g page MyGeneratedPage`)_
+* Component _(`ionic g component MyGeneratedComponent`)_
 * Directive_(`ionic g directive MyGeneratedDirective`)_
 * Pipe (`ionic g pipe MyGeneratedPipe`)_
