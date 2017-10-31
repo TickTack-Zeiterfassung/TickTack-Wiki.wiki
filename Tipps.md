@@ -1,5 +1,5 @@
 # Kommentare
-* Bereichskommentare können durch `/**` + `Enter` erzeugt werden
+* Bereichskommentare können durch `/**` + `Enter` erzeugt werden (Cursor muss dafür über der Methode platziert sein)
 ```
 /**
  * 
