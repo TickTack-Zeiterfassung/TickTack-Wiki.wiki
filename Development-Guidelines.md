@@ -54,3 +54,9 @@
  * Falls nötig detaillierte Beschreibung, was die Klasse macht.
  */
 ```
+
+### Lazy Loading
+Richtig:
+`this.navCtrl.push('ExamplePage');`
+Falsch:
+`this.navCtrl.push(ExamplePage);`
