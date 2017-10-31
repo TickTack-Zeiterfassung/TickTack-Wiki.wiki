@@ -5,7 +5,6 @@
 ```
 /**
  * 
- * 
  * @param {typ} nameOfVariable 
  * @param ...
  * 
