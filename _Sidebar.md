@@ -10,3 +10,4 @@
     * [Webstorm benutzen](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Arbeiten-mit-Webstorm-&-Ionic-=--3)
     * [Ionic Component Doc](http://ionicframework.com/docs/components/#overview)
     * **[Development Guidelines](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Development-Guidelines)**
+    * **[Development Guidelines](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Tipps)**
