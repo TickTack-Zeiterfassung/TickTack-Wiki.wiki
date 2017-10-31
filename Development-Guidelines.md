@@ -7,7 +7,7 @@
 
 ## Allgemein
 * Kommentare auf deutsch
-* möglichst gut, verständlich und alles nötige kommentieren
+* Kommentare möglichst genau und verständlichen formulieren
 * Alle tslint-Fehler beheben
 
 ## TypeScript
