@@ -56,6 +56,8 @@
 ```
 
 ### Lazy Loading
+Wir verwenden Lazy Loading, d.h. eine Page muss nicht importiert und dem NavigationController übergeben werden. Stattdessen reicht es aus, den Page Namen als String zu übergeben.
+
 Richtig:
 `this.navCtrl.push('ExamplePage');`
 
