@@ -58,5 +58,6 @@
 ### Lazy Loading
 Richtig:
 `this.navCtrl.push('ExamplePage');`
+
 Falsch:
 `this.navCtrl.push(ExamplePage);`
