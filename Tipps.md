@@ -18,3 +18,4 @@ Das Ionic Command Line Interface kann uns durch den Befehl `ionic generate [<typ
 * Component _(`ionic g component MyGeneratedComponent`)_
 * Directive_(`ionic g directive MyGeneratedDirective`)_
 * Pipe (`ionic g pipe MyGeneratedPipe`)_
+[https://ionicframework.com/docs/cli/generate/](https://ionicframework.com/docs/cli/generate/)
