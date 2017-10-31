@@ -13,4 +13,4 @@ Bereichskommentare können durch `/**` + `Enter` erzeugt werden (Cursor muss daf
 ```
 
 ## Ionic
-* Pages _(´ionic g page MyGeneratedPage´)_
+* Pages _(`ionic g page MyGeneratedPage`)_
