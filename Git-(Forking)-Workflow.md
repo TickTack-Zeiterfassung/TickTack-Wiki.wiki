@@ -1,6 +1,3 @@
-[TODO](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
-# Projekt forken
-
 1. Fork erstellen
 ![](https://image.prntscr.com/image/0m_8B3biSgu08YP3bu7vng.png)
 2. Fork-Adresse kopieren
