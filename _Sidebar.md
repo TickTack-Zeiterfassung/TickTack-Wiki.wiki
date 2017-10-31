@@ -2,6 +2,7 @@
 * Git
     * [Git installieren](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Git-installieren-&-konfigurieren)
     * [Git Workflow](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Git-(Forking)-Workflow)
+    * [Wie halte ich meinen Fork Up-To-Date?](https://gist.github.com/CristinaSolana/1885435)
 * Ionic
     * [Ionic vorbereiten](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Ionic-vorbereiten)
     * [Testen (Simulator/Device)](https://github.com/TickTack-Zeiterfassung/TickTack-Wiki/wiki/Ionic-testen-(Simulator-&-Device))
