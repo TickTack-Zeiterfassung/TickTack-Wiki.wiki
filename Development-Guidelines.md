@@ -1,1 +1,2 @@
-todododo
+# Git
+* Commits immer mit sinnvoller Bezeichnung.
