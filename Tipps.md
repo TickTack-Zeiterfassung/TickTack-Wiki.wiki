@@ -1,6 +1,4 @@
-# Tipps
-
-## Kommentare
+# Kommentare
 * Bereichskommentare können durch `/**` + `Enter` erzeugt werden
 ```
 /**
