@@ -20,6 +20,7 @@
 * Camelcase bei Variablen verwenden _(`myVariableName` statt `myvariablename`)_
 * alle Variablen typisieren und nicht `any` verwenden _(`private variableName: string;` statt `private variableName;` oder `private variableName: any;`)_
 * jede Methode zur Dokumentation mit einem Blockkommentar versehen:
+    
     /**
      * Kurze Beschreibung der Methode
      * 
@@ -42,6 +43,7 @@
 * verständliche Klassennamen verwenden, keine Verben in Klassennamen _(`HomePageController` statt `ClassDoesSomething`)_
 * Klassen- bzw. Objektvariablen immer als private deklararieren und (falls Zugriff von außen benötigt) Getter- und Setter-Methoden erstellen
 * jede Klasse zur Dokumentation mit einem Blockkommentar versehen:
+
     /**
      * @author Name des Autors
      *
