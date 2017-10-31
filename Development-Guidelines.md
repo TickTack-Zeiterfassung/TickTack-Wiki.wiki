@@ -20,15 +20,16 @@
 * Camelcase bei Variablen verwenden _(`myVariableName` statt `myvariablename`)_
 * alle Variablen typisieren und nicht `any` verwenden _(`private variableName: string;` statt `private variableName;` oder `private variableName: any;`)_
 * jede Methode zur Dokumentation mit einem Blockkommentar versehen:
-    
-    /**
-     * Kurze Beschreibung der Methode
-     * 
-     * @param {typ} nameOfVariable Wozu ist die Variable?
-     * @param ...
-     * 
-     * @returns {typ} Was genau wird zurückgegeben?
-     */
+```
+/**
+ * Kurze Beschreibung der Methode
+ * 
+ * @param {typ} nameOfVariable Wozu ist die Variable?
+ * @param ...
+ * 
+ * @returns {typ} Was genau wird zurückgegeben?
+ */
+```
 
 ### Methoden
 * Bezeichnungen von Methoden in Englisch _(`method` statt `methode`)_
