@@ -62,4 +62,8 @@ Richtig:
 `this.navCtrl.push('ExamplePage');`
 
 Falsch:
-`this.navCtrl.push(ExamplePage);`
+`
+import { ExamplePage } from 'pages/example-page';
+
+this.navCtrl.push(ExamplePage);
+`
