@@ -45,10 +45,12 @@
 * Klassen- bzw. Objektvariablen immer als private deklararieren und (falls Zugriff von außen benötigt) Getter- und Setter-Methoden erstellen
 * jede Klasse zur Dokumentation mit einem Blockkommentar versehen:
 
-    /**
-     * @author Name des Autors
-     *
-     * Kurze Klasseninfo/-überschrift
-     *
-     * Falls nötig detaillierte Beschreibung, was die Klasse macht.
-     */
+```
+/**
+ * @author Name des Autors
+ *
+ * Kurze Klasseninfo/-überschrift
+ *
+ * Falls nötig detaillierte Beschreibung, was die Klasse macht.
+ */
+```
